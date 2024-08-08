@@ -1,6 +1,6 @@
 **Welcome to the BuildY ([TailwindCSS Layout builder](https://github.com/hinddy/tailwind-builder)) Wiki!**
 
-![BuildY TailwindCSS Layout builder](https://raw.githubusercontent.com/hinddy/tailwind-builder/main/img/buildy-min.png)
+![BuildY TailwindCSS Layout builder](https://raw.githubusercontent.com/hinddy/.github/main/assets/buildy-min.png)
 
 # BuildY: Your TailwindCSS Layout Companion
 
